@@ -1,4 +1,4 @@
-:::{list-table} Graduate Center 
+:::{list-table}
 
 * - Graduate Center Title IX Coordinator
   - Pinar Ozgo
