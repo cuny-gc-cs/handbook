@@ -22,6 +22,6 @@ site:
     - title: GC Computer Science Student Handbook
       url: https://cuny-gc-cs.github.io/handbook/
   options:
-    - logo: docs/_static/GC_LOGO_HORIZ_WEB_005DAA.svg
-    - logo_dark: docs/_static/GC_LOGO_HORIZ_WHITE.svg
-    - logo_text: Computer Science student handbook
+    logo: docs/_static/GC_LOGO_HORIZ_WEB_005DAA.svg
+    logo_dark: docs/_static/GC_LOGO_HORIZ_WHITE.svg
+    logo_text: Computer Science student handbook
