@@ -78,7 +78,7 @@ __Systems and Computational Science__
 
 ::::::{card} Level III
 - [ ] Select dissertation proposal committee: Advisor + 2 faculty members in CS or related interdisciplinary field + 1 outside member (external of CUNY)
-- [ ] Dissertation proposal distributed to Dissertation Proposal Committee and the Program Office at least 4 weeks ahead of oral presentation date
+- [ ] Dissertation proposal distributed to Dissertation Proposal Committee and the Program Office at least 4 weeks before oral presentation date
 - [ ] Dissertation proposal presented to and approved by Dissertation Proposal Committee
 - [ ] At least one paper submitted for publication in either a peer-reviewed conference or a professional journal.
 - [ ] Dissertation distributed to Examining Committee and Program Office at least 4 weeks ahead of oral presentation date. 

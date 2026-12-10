@@ -35,7 +35,7 @@ The first exam is defined to be passing Algorithms and an additional three cours
 ::::
 
 :::{danger} Warning
-If your grade in Algorithms is below a B+, you are unable to reach the required GPA.
+If your grade in Algorithms is **below a B+**, you will be unable to reach the required GPA.
 :::
 
 :::{table} Passing grade combinations. (A+ and A are not distinguished for GPA calculation)
@@ -87,7 +87,7 @@ Readiness to start research in a chosen field of interest is proven through the 
 
 ### Research Tool
 
-Before advancing to candidacy (Level III), a student is required to show high-level programming proficiency by submitting to the Executive Officer a **large computer program, written by themselves**. This program can be one written in industry, one developed on his/her own, or one developed as part of a course that requires the writing of a large program.
+Before advancing to candidacy (Level III), a student is required to show high-level programming proficiency by submitting to the Executive Officer a **large computer program, written by themselves**. This program can be one written in industry, one developed on their own, or one developed as part of a course that requires the writing of a large program.
 
 The research tool **must** be a program that:
 
@@ -97,7 +97,7 @@ The research tool **must** be a program that:
 * is well-documented with in-code comments written in English and README/instructional documents that make it easy to utilize, and;
 * is published in an online software repository such as GitHub.
 
-The research tool should be sent to both the Executive Officer and the CS office (compsci@gc.cuny.edu) as a link to a public GitHub repository. Written prior approval is required from the EO if the tool cannot be shared publicly. The research tool must be sent to the EO and CS office at least two weeks prior to any level change deadlines; it is the student's responsibility to consult the GC Academic Calendar for said deadlines.
+The research tool should be sent to both the Executive Officer and the CS office as a link to a public GitHub repository. Written prior approval is required from the EO if the tool cannot be shared publicly. The research tool must be sent to the EO and CS office at least two weeks prior to any level change deadlines; it is the student's responsibility to consult the GC Academic Calendar for said deadlines.
 
 
 ### Level III
@@ -178,6 +178,6 @@ Finding an internship or a faculty advisor for the capstone projects is the resp
 
 # Advanced Certificate Data Science
 
-For an Advanced Certificate in Data Sciecne, the student must complete the four MSc Core Courses.
+For an Advanced Certificate in Data Science, the student must complete the four MSc Core Courses.
 
 Students not in the Computer Scence or Data Science programs who want to pursue the advanced certificate should contact the program office about evaluating their readiness for the courses before receiving an exceptional allowance to enroll in the core courses.
