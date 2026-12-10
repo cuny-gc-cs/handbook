@@ -1,15 +1,19 @@
 :::{list-table} Graduate Center 
 
-* - Pinar Ozgo, Graduate Center Title IX Coordinator
+* - Graduate Center Title IX Coordinator
+  - Pinar Ozgo
   - 212-817-7410 
   - ComplianceDiversity@gc.cuny.edu
-* - John Flaherty, Graduate Center Public Safety
+* - Graduate Center Public Safety
+  - John Flaherty,
   - 212-817-7761 
   - JFlaherty@gc.cuny.edu
-* - Matthew Schoengood, Vice President for Student Affairs
+* - Vice President for Student Affairs
+  - Matthew Schoengood, 
   - 212-817-7400
   - MSchoengood@gc.cuny.edu
-* - Pinar Ozgu, Interim Vice President of Institutional Equity and Human Resources		
+* - Vice President of Institutional Equity and Human Resources 
+  - Pinar Ozgu	
   - 212-817-7410
   - pozgu@gc.cuny.edu
 :::
