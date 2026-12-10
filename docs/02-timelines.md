@@ -1,5 +1,5 @@
 ---
-title: Recommended timeline to degree
+title: Recommended Timeline to Degree
 ---
 
 ::::::{tab-set}
@@ -7,13 +7,13 @@ title: Recommended timeline to degree
 
 # Year One: First Semester
 
-The focus for the first year should be on clearing the requirements on the First Exam.
+The focus for the first year should be clearing the requirements of the First Exam.
 
 ## First Semester
 
 **Take CSC 70010 Algorithms**. The Algorithms course is offered every fall semester, and is a crucial component of the First Exam of the program.
 
-Take additional courses, focus on the PhD Core Courses:
+Take additional courses, focusing on the PhD Core Courses:
 
 ::::{card} PhD Core Courses
 ### Algorithms and Theory
@@ -42,34 +42,41 @@ Take additional courses, focus on the PhD Core Courses:
 
 Take CSC 80010 Research Survey. The Research Survey course is a mandatory component of the studies in Level I, and is usually offered every spring semester.
 
-Take additional core courses to ensure you have the required total of 4 courses, including Algorithms, spread over all three categories.
-
-Make sure you have a polished research tool on GitHub to demonstrate your software creation proficiency.
-
-At this stage, the program office will ask for transfer from a previous Master's degree: up to 30 credits of relevant coursework may be transferred.
-
-With a transfer, you should be able to reach 45 credits by the end of the first year, and proceed to Level II.
+Take additional core courses to ensure you have the required total of 4 courses, including Algorithms, spread over all three categories. Pass the First Exam.
 
 # Year Two
+During your second year, you will continue taking courses, working towards the requisite 60 credits. At least two of these courses must have course numbers above 80020. All students should determine their intended area of research, and, if they do not already have an advisor, find one whose expertise matches your chosen research area. 
 
-**With transfer credits:** continue to take courses to reach 60 credits, and if you do not already have an advisor, find one and figure out your intended area of research.
+**For Students with a Relevant Prior Master's Degree** 
+Once you have passed the First Exam, you may request that the Program office evaluate potential transfer credits from a previous Master's degree: up to 30 credits of relevant coursework may be transferred.
 
-You should be able to finish Year Two with your Second Exam and progress to Level III.
+With a transfer, you should be able to reach 45 credits by the beginning of the second year, proceeding to Level II.
 
-**Without transfer credits:** continue to take courses to reach 45 credits. You should be able to proceed to Level II by the end of Year Two.
+Continue to take courses to reach 60 credits.
+
+**For Students <u>without</u> a Relevant Prior Master's Degree**
+Continue to take courses (at least 6 3-credit courses) to work towards reaching 45 credits. 
+
+**Research Tool Requirement (All Students)**
+All students should have a polished research tool, written by themselves and published via GitHub, to demonstrate their software creation proficiency and that should be useful to other researchers in their chosen field.
 
 # Year Three
 
-**With transfer credits:** do research, draw up your intended dissertation project as a project proposal.
+**For Students with a Relevant Prior Master's Degree**
+During the first semester, write up a Second Exam report and find a Second Exam committee. Finish with Second Exam. Advance to Level III.
 
-**Without transfer credits:** take remaining courses to reach 60 credits. You may be able to finish the fall semester with your Second Exam and proceed to Level III in the spring. Then do research,  draw up your intended dissertation project as a project proposal.
+During the second semester, continue to do research and work towards drawing up your intended dissertation project as a project proposal.
 
-Regardless of transfer status, sometime near the end of Year Three, beginning of Year Four, present your intended dissertation research to your Dissertation Proposal Committee.
+**For Students <u>without</u> a Relevant Prior Master's Degree**
+Continue to take courses (at least 6 3-credit courses) passing the 45 credit threshold. Advance to Level II.
 
-# Year Four and Beyond
+# Year Four
+All students, regardless of transfer credit status, should be performing research and will present their intended dissertation research to their Dissertation Proposal Committee.
 
-Present and defend your dissertation proposal.
+**For Students <u>without</u> a Relevant Prior Master's Degree**
+Continue to take courses (at least 3 3-credit courses) passing the 60 credit threshold. Write up a Second Exam report and find a Second Exam committee. Finish with Second Exam. Advance to Level III.
 
+# Year Five
 Do your dissertation research.
 
 Write your dissertation.
@@ -84,7 +91,7 @@ Graduate.
 
 For full-time studies (taken to mean 15 credits per semester)
 
-# Semester One
+**Semester One**
 
 As many as possible of the required courses:
 
@@ -95,7 +102,7 @@ As many as possible of the required courses:
 
 Also any electives that are of particular interest. Special Topics courses are unlikely to repeat and should be prioritized when they align with your interests.
 
-# Semester Two
+**Semester Two**
 
 The remaining required courses, freely chosen electives, for a total of three courses. The Capstone internship or projects.
 :::::
