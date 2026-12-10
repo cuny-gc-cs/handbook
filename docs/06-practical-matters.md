@@ -30,4 +30,4 @@ Please inform the [APO](08-contacts.md) upon change of local address and telepho
 
 # Transfer Credits
 
-Students who have earned a master’s degree elsewhere may receive a maximum of 30 advanced standing transfer credits provided an official transcript and diploma is submitted with the application.  Please be advised, however, that transfer credits cannot be used toward the credit requirement of the campus-based master’s degree.
+Students who have earned a master’s degree elsewhere may receive a maximum of 30 advanced standing transfer credits provided an official transcript and diploma is submitted with the application. The department automatically evaluates transfer credits when assessing whether a student has met the requirements to advance to level II. If a student has completed 20 credits at The Graduate Center and transfer credits have not been assessed, reach out to `compsci@gc.cuny.edu`. Please be advised, however, that transfer credits cannot be used toward the credit requirement of the campus-based master’s degree.

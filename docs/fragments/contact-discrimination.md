@@ -1,4 +1,4 @@
-:::{list-table}
+:::{list-table} Graduate Center 
 
 * - Pinar Ozgo, Graduate Center Title IX Coordinator
   - 212-817-7410 
