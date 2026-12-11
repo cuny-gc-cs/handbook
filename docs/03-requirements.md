@@ -104,7 +104,7 @@ The research tool **must** be a program that:
 * is well-documented with in-code comments written in English and README/instructional documents that make it easy to utilize, and;
 * is published in an online software repository such as GitHub.
 
-The research tool should be sent to both the Executive Officer and the CS office as a link to a public GitHub repository. Written prior approval is required from the EO if the tool cannot be shared publicly. The research tool must be sent to the EO and CS office at least two weeks prior to any level change deadlines; it is the student's responsibility to consult the GC Academic Calendar for said deadlines.
+The research tool should be sent to both the Executive Officer and the CS office as a link to a public GitHub repository. Written prior approval is required from the EO if the tool cannot be shared publicly. The research tool must be sent to the EO and CS office at least **two weeks prior** to any level change deadlines; it is the student's responsibility to consult the [GC Academic Calendar](https://www.gc.cuny.edu/registrar/academic-calendar) for said deadlines.
 
 
 ### Level III
