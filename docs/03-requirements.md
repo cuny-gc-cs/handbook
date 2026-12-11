@@ -2,7 +2,9 @@
 title: Course and Examination Requirements
 ---
 
-# PhD Computer Science
+
+:::::::{tab-set}
+::::::{tab-item} PhD Computer Science
 
 PhD Student progress is measured in terms of **levels**: there are three levels, and they impact expectations, tuition costs.
 Full-time studies for maintaining visa status is 7 credits per semester.
@@ -34,11 +36,13 @@ The first exam is defined to be passing Algorithms and an additional three cours
 * CSC 76010 Parallel Scientific Computing
 ::::
 
-:::{danger} Warning
+:::::{danger} Warning
 If your grade in Algorithms is **below a B+**, you will be unable to reach the required GPA.
-:::
 
-:::{table} Passing grade combinations. (A+ and A are not distinguished for GPA calculation)
+
+::::{dropdown}Passing grade combinations.
+
+:::{table}
 | Algorithms | Core 1 | Core 2 | Core 3 |
 |------------|--------|--------|--------|
 | A+ or A | A+ or A | A+ or A | A+ or A |
@@ -56,6 +60,9 @@ If your grade in Algorithms is **below a B+**, you will be unable to reach the r
 | B+ | A+ or A | A+ or A | A+ or A |
 | B+ | A+ or A | A+ or A | A- |
 :::
+A+ and A are not distinguished for GPA calculation.
+::::
+:::::
 
 The core course requirement **must** be finished by the end of the fourth semester in the program.
 
@@ -123,7 +130,7 @@ The student must:
 3. Hold an oral presentation and examination. This is a 45 minute open seminar followed by a closed questioning by the committee. 
 
 ```{note}
-If a student changes area of intended research, the Second Exam Committee may determine that a new Second Exam is needed before the Dissertation Proposal defense can be scheduled.
+If a student changes their area of intended research, the Second Exam Committee may determine that a new Second Exam is needed before the Dissertation Proposal defense can be scheduled.
 ```
 
 ## Advancement to Candidacy
@@ -166,7 +173,8 @@ The Graduate Center awards an en route M. Phil. Degree to students who advance t
 
 The requirement of 45 credits cannot include courses for which SP grades are received or any advanced standing transfer credits.  The student who wishes to receive a campus-based master's degree should make an appointment with the Executive Officer and the campus Department Chair.
 
-# MSc Data Science
+::::::
+::::::{tab-item} MSc Data Science
 
 For a MSc Data Science, the student must complete:
 
@@ -175,9 +183,12 @@ For a MSc Data Science, the student must complete:
 3. A capstone internship or two capstone projects.
 
 Finding an internship or a faculty advisor for the capstone projects is the responsibility of the student.
+::::::
 
-# Advanced Certificate Data Science
+::::::{tab-item} Advanced Certificate Data Science
 
 For an Advanced Certificate in Data Science, the student must complete the four MSc Core Courses.
 
 Students not in the Computer Scence or Data Science programs who want to pursue the advanced certificate should contact the program office about evaluating their readiness for the courses before receiving an exceptional allowance to enroll in the core courses.
+::::::
+:::::::
