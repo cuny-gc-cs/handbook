@@ -165,7 +165,10 @@ A student on a GCF, or studying while already employed at CUNY, is at liberty to
 
 ## En Route Master's Degree
 
-The Graduate Center awards an en route M. Phil. Degree to students who advance to Ph.D. candidacy as described above.  If a student decides to withdraw from the Program prior to advancing to Ph.D. candidacy, they may request a master’s degree from the CUNY college at which their research was performed.  These master’s degree may be M.A. or M.S. degrees.  Students should consult with the campus Department Chair at their campus as to the precise requirements for a campus-based master’s degree.  In general, the requirements are, as follows:
+The Graduate Center awards an en route M. Phil. Degree to students who [advance to Ph.D. candidacy](docs/03-requirements#advancement-to-candidacy)
+
+### Campus Based Master's
+If a student decides to withdraw from the Program prior to advancing to Ph.D. candidacy, they may request a master’s degree from the CUNY college at which their research was performed.  These master’s degree may be M.A. or M.S. degrees.  Students should consult with the campus Department Chair at their campus as to the precise requirements for a campus-based master’s degree.  In general, the requirements are, as follows:
 
 1. a minimum of 45 credits with an average grade of B
 2. passing the First Examination, and
